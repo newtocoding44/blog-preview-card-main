@@ -1,0 +1,80 @@
+body {
+    font-family: 'Figtree', sans-serif;
+    background-color: hsl(47, 88%, 63%);
+    font-size: 16px;
+}
+
+.main {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+}
+
+.card {
+    background-color: hsl(0, 0%, 100%);
+    width: 480px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 10px 10px;
+    padding: 30px;
+}
+
+.card-img {
+    width: 100%;
+    height: 220px;
+    display: block;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+
+h1 {
+    background-color: hsl(47, 88%, 63%);
+    font-size: 12px;
+    padding: 10px;
+    width: 80px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: 800;
+    font-size: 1.1rem;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.date {
+    margin-top: 10px;
+}
+
+.card-heading {
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.description {
+    font-size: 1.5rem;
+    color: hsl(0, 0%, 42%);
+    margin-bottom: 30px;
+}
+.author-section {
+    display: flex;
+    flex-direction: row;
+    font-weight: 800;
+}
+
+.author-img {
+    margin-right: 20px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+}
+
+@media (min-width: 768px) {
+    .card {
+        max-width: 480px;
+        padding: 30px;
+    }
+}
